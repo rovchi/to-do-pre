@@ -1,15 +1,16 @@
 .to-do__item-text {
   flex-grow: 1;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+
   font-weight: 900;
   font-size: 24px;
   line-height: 29px;
   color: #fff;
-  padding-inline-end: 50px;
-}
 
-.to-do__item-text {
-  min-width: 0;
-  max-width: 100%;
+  padding-inline-end: 50px;
+
   white-space: normal;
   overflow-wrap: anywhere;
 }
